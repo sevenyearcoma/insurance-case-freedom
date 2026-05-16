@@ -1,0 +1,2 @@
+loss_ratio_after,share_group_1,share_group_2,avg_price_change,avg_increase_increased,share_at_3x_cap,group_1_loss_ratio,group_2_loss_ratio,loss_ratio_before,loss_calibration,pricing_low_threshold,pricing_high_threshold,pricing_alpha,pricing_discount_factor,pricing_max_increase
+0.7138943888848569,0.1494726935532981,0.8505273064467019,2.0551347934664705,2.221089411011533,0.2168738062944612,0.840015738847355,0.685048823293306,1.16856630417971,0.07674245862165245,0.14905406202923044,1.176824425030078,0.9997192111046301,0.8247577445703763,3.0
