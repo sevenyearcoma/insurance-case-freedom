@@ -5,3 +5,22 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 
+# Large data files — share separately
+sanj/*.csv
+outputs/preprocessed/
+outputs/meta/
+
+# Generated artifacts
+outputs/submission.csv
+outputs/figures/
+models/
+
+# Intermediate / scratch
+_run_iter*.py
+_gen_notebook.py
+test.ipynb
+test_new.ipynb
+test_ne.ipynb
+notebooks/
+*.7z
+
